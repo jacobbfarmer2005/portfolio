@@ -1,9 +1,9 @@
 {
     "id": "D9F92936",
-    "path": "~/isa401/portfolio/index.html",
+    "path": "C:/Users/jacob/Documents/isa401/portfolio/index.html",
     "project_path": "index.html",
     "type": "html",
-    "hash": "0",
+    "hash": "1180153120",
     "contents": "",
     "dirty": false,
     "created": 1788224528531.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "33,39",
-        "scrollLine": "16"
+        "cursorPosition": "157,0",
+        "scrollLine": "139"
     },
     "folds": "",
-    "lastKnownWriteTime": 1788228989,
+    "lastKnownWriteTime": 1796429165,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1788228989543,
+    "last_content_update": 1796429165983,
     "read_only": false,
     "read_only_alternatives": []
 }
