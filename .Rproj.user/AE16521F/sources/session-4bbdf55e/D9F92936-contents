@@ -151,12 +151,10 @@ I will be joining Regions Bank as an Market, Liquidity, & Capital Risk Analyst i
 <article>
 <h3>Business Intelligence and Data Visualization (for ISA 401): NCAA Recruitment</h3>
 <p>A project to reseach and analyze College Football data to understand how communities shape university recruits.
-My role in this project included data acquisition of many sources, data cleaning, data merging, and data validation.
-
-Our research question was this: Which U.S. communities produce the most FBS players per capita, and which community characteristics (income, population density, education, poverty rate, etc.) best explain the differences?
-We found that recruitment is primarily centered in the Southeast, and is not generally impacted by a player's community demographics.
-
-See the full GitHub repository at the link below.</p>
+My role in this project included data acquisition of many sources, data cleaning, data merging, and data validation</p>
+<p>Our research question was this: Which U.S. communities produce the most FBS players per capita, and which community characteristics (income, population density, education, poverty rate, etc.) best explain the differences?</p>
+<p>We found that recruitment is primarily centered in the Southeast, and is not generally impacted by a player's community demographics.</p>
+<p>See the full GitHub repository at the link below.</p>
 <ul class="chips">
 <li>R</li>
 <li>RStudio</li>
